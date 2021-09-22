@@ -1,4 +1,4 @@
-# Descrição da proposta de como funcionará o sistema num aspecto geral.
+## Descrição da proposta de como funcionará o sistema num aspecto geral.
 
 O software para a assistência técnica Briquete atuará nas áreas de orçamento, ordem de serviço e almoxarifado, em cada área o funcionário terá somente acesso aos dados de suas respectivas funções. 
 Sobre a área de orçamento, o sistema terá campos para o cadastro do cliente que poderá sempre ser reutilizado quando o cliente vier pois ficará na base de dados, cadastro do equipamento e suas informações como defeito ou se está voltando da garantia, status de como está o andamento do orçamento, ou seja se foi rejeitado, se tem de fazer contato com o cliente entre outras funcionalidades, após aceito pelo cliente o orçamento passa a ser uma ordem de serviço.
